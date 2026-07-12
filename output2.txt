@@ -1,0 +1,338 @@
+﻿python : 2026-07-11 19:56:25,256 - __main__ - INFO - ==========================
+======================================================
+At line:1 char:1
++ python main.py 2>&1 | Out-File output2.txt -Encoding UTF8; Get-Conten ...
++ ~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : NotSpecified: (2026-07-11 19:5...=============== 
+   :String) [], RemoteException
+    + FullyQualifiedErrorId : NativeCommandError
+ 
+2026-07-11 19:56:25,256 - __main__ - INFO - Trading Agents System - Starting
+2026-07-11 19:56:25,256 - __main__ - INFO - ===================================
+=============================================
+2026-07-11 19:56:27,049 - __main__ - INFO - Analyzing universe: ['AAPL', 
+'MSFT', 'NVDA', 'GOOGL', 'META', 'AMZN', 'TSLA']
+2026-07-11 19:56:27,049 - __main__ - INFO - 
+============================================================
+2026-07-11 19:56:27,049 - __main__ - INFO - Analyzing: AAPL
+2026-07-11 19:56:27,049 - __main__ - INFO - 
+============================================================
+2026-07-11 19:56:27,049 - src.core.orchestrator - INFO - Running trading agent 
+graph for symbol=AAPL
+2026-07-11 19:56:27,820 - src.data.market_data - INFO - Market snapshot for 
+NVDA: {'dailyBar': {'c': 210.99, 'h': 210.99, 'l': 202.07, 'n': 58888, 'o': 
+202.11, 't': '2026-07-10T04:00:00Z', 'v': 7548841, 'vw': 208.757233}, 
+'latestQuote': {'ap': 230, 'as': 400, 'ax': 'V', 'bp': 210.47, 'bs': 100, 
+'bx': 'V', 'c': ['R'], 't': '2026-07-10T20:46:39.940646267Z', 'z': 'C'}, 
+'latestTrade': {'c': ['@'], 'i': 58884, 'p': 210.99, 's': 100, 't': 
+'2026-07-10T19:59:59.926998578Z', 'x': 'V', 'z': 'C'}, 'minuteBar': {'c': 
+210.99, 'h': 210.99, 'l': 210.65, 'n': 941, 'o': 210.67, 't': 
+'2026-07-10T19:59:00Z', 'v': 86208, 'vw': 210.775257}, 'prevDailyBar': {'c': 
+202.695, 'h': 204.58, 'l': 198.98, 'n': 42515, 'o': 204.46, 't': 
+'2026-07-09T04:00:00Z', 'v': 4867367, 'vw': 202.312089}, 'symbol': 'NVDA'}
+2026-07-11 19:56:27,823 - src.data.market_data - INFO - Market snapshot for 
+META: {'dailyBar': {'c': 669.25, 'h': 677.86, 'l': 658.5, 'n': 36406, 'o': 
+660.335, 't': '2026-07-10T04:00:00Z', 'v': 1768166, 'vw': 668.850935}, 
+'latestQuote': {'ap': 707.58, 'as': 40, 'ax': 'V', 'bp': 641.32, 'bs': 40, 
+'bx': 'V', 'c': ['R'], 't': '2026-07-10T20:00:00.001606723Z', 'z': 'C'}, 
+'latestTrade': {'c': ['@'], 'i': 36404, 'p': 669.25, 's': 100, 't': 
+'2026-07-10T19:59:58.755861202Z', 'x': 'V', 'z': 'C'}, 'minuteBar': {'c': 
+669.25, 'h': 670.39, 'l': 668.735, 'n': 461, 'o': 670.39, 't': 
+'2026-07-10T19:59:00Z', 'v': 16033, 'vw': 669.332998}, 'prevDailyBar': {'c': 
+631.48, 'h': 633.26, 'l': 577.21, 'n': 24114, 'o': 584.005, 't': 
+'2026-07-09T04:00:00Z', 'v': 1030716, 'vw': 610.630934}, 'symbol': 'META'}
+2026-07-11 19:56:27,827 - src.data.market_data - INFO - Market snapshot for 
+GOOGL: {'dailyBar': {'c': 357.17, 'h': 357.8, 'l': 352.79, 'n': 15794, 'o': 
+357.8, 't': '2026-07-10T04:00:00Z', 'v': 608752, 'vw': 355.467064}, 
+'latestQuote': {'ap': 375.31, 'as': 40, 'ax': 'V', 'bp': 339.47, 'bs': 40, 
+'bx': 'V', 'c': ['R'], 't': '2026-07-10T20:00:00.482157716Z', 'z': 'C'}, 
+'latestTrade': {'c': ['@'], 'i': 15792, 'p': 357.17, 's': 40, 't': 
+'2026-07-10T19:59:58.524790026Z', 'x': 'V', 'z': 'C'}, 'minuteBar': {'c': 
+357.17, 'h': 357.18, 'l': 356.82, 'n': 403, 'o': 357.06, 't': 
+'2026-07-10T19:59:00Z', 'v': 16045, 'vw': 356.91768}, 'prevDailyBar': {'c': 
+358.88, 'h': 359.615, 'l': 351.105, 'n': 19428, 'o': 355.135, 't': 
+'2026-07-09T04:00:00Z', 'v': 887524, 'vw': 355.274507}, 'symbol': 'GOOGL'}
+2026-07-11 19:56:27,841 - src.data.market_data - INFO - Market snapshot for 
+MSFT: {'dailyBar': {'c': 385.09, 'h': 391.8, 'l': 381.54, 'n': 23098, 'o': 
+387.64, 't': '2026-07-10T04:00:00Z', 'v': 969305, 'vw': 385.123628}, 
+'latestQuote': {'ap': 0, 'as': 0, 'ax': ' ', 'bp': 367.94, 'bs': 40, 'bx': 
+'V', 'c': ['R'], 't': '2026-07-10T20:00:03.683879046Z', 'z': 'C'}, 
+'latestTrade': {'c': ['@'], 'i': 23097, 'p': 385.09, 's': 80, 't': 
+'2026-07-10T19:59:59.040166666Z', 'x': 'V', 'z': 'C'}, 'minuteBar': {'c': 
+385.09, 'h': 385.1, 'l': 384.795, 'n': 508, 'o': 384.94, 't': 
+'2026-07-10T19:59:00Z', 'v': 20324, 'vw': 384.892649}, 'prevDailyBar': {'c': 
+384.24, 'h': 384.64, 'l': 373.475, 'n': 25033, 'o': 374.47, 't': 
+'2026-07-09T04:00:00Z', 'v': 1217629, 'vw': 379.475098}, 'symbol': 'MSFT'}
+2026-07-11 19:56:27,843 - src.data.market_data - INFO - Market snapshot for 
+TSLA: {'dailyBar': {'c': 407.77, 'h': 413.09, 'l': 402.965, 'n': 15822, 'o': 
+411.47, 't': '2026-07-10T04:00:00Z', 'v': 773399, 'vw': 409.321199}, 
+'latestQuote': {'ap': 0, 'as': 0, 'ax': ' ', 'bp': 389.84, 'bs': 40, 'bx': 
+'V', 'c': ['R'], 't': '2026-07-10T20:00:01.011887886Z', 'z': 'C'}, 
+'latestTrade': {'c': ['@', 'T'], 'i': 15817, 'p': 407.43, 's': 113, 't': 
+'2026-07-10T20:08:12.898555594Z', 'x': 'V', 'z': 'C'}, 'minuteBar': {'c': 
+407.43, 'h': 407.43, 'l': 407.43, 'n': 2, 'o': 407.43, 't': 
+'2026-07-10T20:08:00Z', 'v': 120, 'vw': 407.43}, 'prevDailyBar': {'c': 406.51, 
+'h': 407.82, 'l': 390.99, 'n': 14539, 'o': 393.82, 't': 
+'2026-07-09T04:00:00Z', 'v': 720533, 'vw': 400.755388}, 'symbol': 'TSLA'}
+2026-07-11 19:56:27,862 - src.data.market_data - INFO - Market snapshot for 
+AMZN: {'dailyBar': {'c': 245.35, 'h': 251, 'l': 244.465, 'n': 17618, 'o': 
+250.03, 't': '2026-07-10T04:00:00Z', 'v': 1174412, 'vw': 245.966497}, 
+'latestQuote': {'ap': 257.28, 'as': 100, 'ax': 'V', 'bp': 236.93, 'bs': 100, 
+'bx': 'V', 'c': ['R'], 't': '2026-07-10T20:00:00.00620682Z', 'z': 'C'}, 
+'latestTrade': {'c': ['@'], 'i': 17604, 'p': 245.35, 's': 100, 't': 
+'2026-07-10T19:59:58.946928108Z', 'x': 'V', 'z': 'C'}, 'minuteBar': {'c': 
+245.35, 'h': 245.35, 'l': 245.15, 'n': 456, 'o': 245.165, 't': 
+'2026-07-10T19:59:00Z', 'v': 30912, 'vw': 245.229504}, 'prevDailyBar': {'c': 
+246.96, 'h': 247.3, 'l': 238.265, 'n': 19358, 'o': 240.195, 't': 
+'2026-07-09T04:00:00Z', 'v': 1653255, 'vw': 242.685457}, 'symbol': 'AMZN'}
+2026-07-11 19:56:27,868 - src.data.market_data - INFO - Market snapshot for 
+AAPL: {'dailyBar': {'c': 315.32, 'h': 316.91, 'l': 312.17, 'n': 24693, 'o': 
+314.72, 't': '2026-07-10T04:00:00Z', 'v': 1326282, 'vw': 314.497838}, 
+'latestQuote': {'ap': 0, 'as': 0, 'ax': ' ', 'bp': 298.72, 'bs': 40, 'bx': 
+'V', 'c': ['R'], 't': '2026-07-10T20:00:02.260015826Z', 'z': 'C'}, 
+'latestTrade': {'c': ['@'], 'i': 24687, 'p': 315.32, 's': 64, 't': 
+'2026-07-10T19:59:59.959018437Z', 'x': 'V', 'z': 'C'}, 'minuteBar': {'c': 
+315.32, 'h': 315.34, 'l': 315.02, 'n': 522, 'o': 315.08, 't': 
+'2026-07-10T19:59:00Z', 'v': 30305, 'vw': 315.175353}, 'prevDailyBar': {'c': 
+316.16, 'h': 316.53, 'l': 308.19, 'n': 26195, 'o': 310.45, 't': 
+'2026-07-09T04:00:00Z', 'v': 1441032, 'vw': 313.777278}, 'symbol': 'AAPL'}
+2026-07-11 19:56:27,870 - src.agents.fundamental_agent - WARNING - No 
+fundamental data for AAPL, skipping analysis
+2026-07-11 19:56:27,870 - src.agents.news_agent - INFO - News analysis for AAPL
+2026-07-11 19:56:27,872 - src.agents.quant_agent - INFO - Quant analysis for 
+AAPL
+2026-07-11 19:56:27,873 - src.agents.technical_agent - INFO - Technical 
+analysis for AAPL
+2026-07-11 19:56:28,425 - httpx - INFO - HTTP Request: POST 
+https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-07-11 19:56:28,435 - src.agents.news_agent - INFO - News signal for AAPL: 
+SignalType.HOLD (score: 50.0)
+2026-07-11 19:56:28,514 - httpx - INFO - HTTP Request: POST 
+https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-07-11 19:56:28,515 - src.agents.quant_agent - INFO - Quant signal for 
+AAPL: SignalType.BUY (score: 70.0)
+2026-07-11 19:56:28,613 - httpx - INFO - HTTP Request: POST 
+https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-07-11 19:56:28,616 - src.agents.technical_agent - INFO - Technical signal 
+for AAPL: SignalType.HOLD (score: 50.0)
+2026-07-11 19:56:28,618 - __main__ - ERROR - Error analyzing AAPL: 'Settings' 
+object has no attribute 'weight_technical'
+2026-07-11 19:56:28,618 - __main__ - INFO - 
+============================================================
+2026-07-11 19:56:28,618 - __main__ - INFO - Analyzing: MSFT
+2026-07-11 19:56:28,618 - __main__ - INFO - 
+============================================================
+2026-07-11 19:56:28,618 - src.core.orchestrator - INFO - Running trading agent 
+graph for symbol=MSFT
+2026-07-11 19:56:29,353 - src.data.market_data - INFO - Market snapshot for 
+NVDA: {'dailyBar': {'c': 210.99, 'h': 210.99, 'l': 202.07, 'n': 58888, 'o': 
+202.11, 't': '2026-07-10T04:00:00Z', 'v': 7548841, 'vw': 208.757233}, 
+'latestQuote': {'ap': 230, 'as': 400, 'ax': 'V', 'bp': 210.47, 'bs': 100, 
+'bx': 'V', 'c': ['R'], 't': '2026-07-10T20:46:39.940646267Z', 'z': 'C'}, 
+'latestTrade': {'c': ['@'], 'i': 58884, 'p': 210.99, 's': 100, 't': 
+'2026-07-10T19:59:59.926998578Z', 'x': 'V', 'z': 'C'}, 'minuteBar': {'c': 
+210.99, 'h': 210.99, 'l': 210.65, 'n': 941, 'o': 210.67, 't': 
+'2026-07-10T19:59:00Z', 'v': 86208, 'vw': 210.775257}, 'prevDailyBar': {'c': 
+202.695, 'h': 204.58, 'l': 198.98, 'n': 42515, 'o': 204.46, 't': 
+'2026-07-09T04:00:00Z', 'v': 4867367, 'vw': 202.312089}, 'symbol': 'NVDA'}
+2026-07-11 19:56:29,359 - src.data.market_data - INFO - Market snapshot for 
+GOOGL: {'dailyBar': {'c': 357.17, 'h': 357.8, 'l': 352.79, 'n': 15794, 'o': 
+357.8, 't': '2026-07-10T04:00:00Z', 'v': 608752, 'vw': 355.467064}, 
+'latestQuote': {'ap': 375.31, 'as': 40, 'ax': 'V', 'bp': 339.47, 'bs': 40, 
+'bx': 'V', 'c': ['R'], 't': '2026-07-10T20:00:00.482157716Z', 'z': 'C'}, 
+'latestTrade': {'c': ['@'], 'i': 15792, 'p': 357.17, 's': 40, 't': 
+'2026-07-10T19:59:58.524790026Z', 'x': 'V', 'z': 'C'}, 'minuteBar': {'c': 
+357.17, 'h': 357.18, 'l': 356.82, 'n': 403, 'o': 357.06, 't': 
+'2026-07-10T19:59:00Z', 'v': 16045, 'vw': 356.91768}, 'prevDailyBar': {'c': 
+358.88, 'h': 359.615, 'l': 351.105, 'n': 19428, 'o': 355.135, 't': 
+'2026-07-09T04:00:00Z', 'v': 887524, 'vw': 355.274507}, 'symbol': 'GOOGL'}
+2026-07-11 19:56:29,383 - src.data.market_data - INFO - Market snapshot for 
+AMZN: {'dailyBar': {'c': 245.35, 'h': 251, 'l': 244.465, 'n': 17618, 'o': 
+250.03, 't': '2026-07-10T04:00:00Z', 'v': 1174412, 'vw': 245.966497}, 
+'latestQuote': {'ap': 257.28, 'as': 100, 'ax': 'V', 'bp': 236.93, 'bs': 100, 
+'bx': 'V', 'c': ['R'], 't': '2026-07-10T20:00:00.00620682Z', 'z': 'C'}, 
+'latestTrade': {'c': ['@'], 'i': 17604, 'p': 245.35, 's': 100, 't': 
+'2026-07-10T19:59:58.946928108Z', 'x': 'V', 'z': 'C'}, 'minuteBar': {'c': 
+245.35, 'h': 245.35, 'l': 245.15, 'n': 456, 'o': 245.165, 't': 
+'2026-07-10T19:59:00Z', 'v': 30912, 'vw': 245.229504}, 'prevDailyBar': {'c': 
+246.96, 'h': 247.3, 'l': 238.265, 'n': 19358, 'o': 240.195, 't': 
+'2026-07-09T04:00:00Z', 'v': 1653255, 'vw': 242.685457}, 'symbol': 'AMZN'}
+2026-07-11 19:56:29,394 - src.data.market_data - INFO - Market snapshot for 
+AAPL: {'dailyBar': {'c': 315.32, 'h': 316.91, 'l': 312.17, 'n': 24693, 'o': 
+314.72, 't': '2026-07-10T04:00:00Z', 'v': 1326282, 'vw': 314.497838}, 
+'latestQuote': {'ap': 0, 'as': 0, 'ax': ' ', 'bp': 298.72, 'bs': 40, 'bx': 
+'V', 'c': ['R'], 't': '2026-07-10T20:00:02.260015826Z', 'z': 'C'}, 
+'latestTrade': {'c': ['@'], 'i': 24687, 'p': 315.32, 's': 64, 't': 
+'2026-07-10T19:59:59.959018437Z', 'x': 'V', 'z': 'C'}, 'minuteBar': {'c': 
+315.32, 'h': 315.34, 'l': 315.02, 'n': 522, 'o': 315.08, 't': 
+'2026-07-10T19:59:00Z', 'v': 30305, 'vw': 315.175353}, 'prevDailyBar': {'c': 
+316.16, 'h': 316.53, 'l': 308.19, 'n': 26195, 'o': 310.45, 't': 
+'2026-07-09T04:00:00Z', 'v': 1441032, 'vw': 313.777278}, 'symbol': 'AAPL'}
+2026-07-11 19:56:29,397 - src.data.market_data - INFO - Market snapshot for 
+MSFT: {'dailyBar': {'c': 385.09, 'h': 391.8, 'l': 381.54, 'n': 23098, 'o': 
+387.64, 't': '2026-07-10T04:00:00Z', 'v': 969305, 'vw': 385.123628}, 
+'latestQuote': {'ap': 0, 'as': 0, 'ax': ' ', 'bp': 367.94, 'bs': 40, 'bx': 
+'V', 'c': ['R'], 't': '2026-07-10T20:00:03.683879046Z', 'z': 'C'}, 
+'latestTrade': {'c': ['@'], 'i': 23097, 'p': 385.09, 's': 80, 't': 
+'2026-07-10T19:59:59.040166666Z', 'x': 'V', 'z': 'C'}, 'minuteBar': {'c': 
+385.09, 'h': 385.1, 'l': 384.795, 'n': 508, 'o': 384.94, 't': 
+'2026-07-10T19:59:00Z', 'v': 20324, 'vw': 384.892649}, 'prevDailyBar': {'c': 
+384.24, 'h': 384.64, 'l': 373.475, 'n': 25033, 'o': 374.47, 't': 
+'2026-07-09T04:00:00Z', 'v': 1217629, 'vw': 379.475098}, 'symbol': 'MSFT'}
+2026-07-11 19:56:29,407 - src.data.market_data - INFO - Market snapshot for 
+META: {'dailyBar': {'c': 669.25, 'h': 677.86, 'l': 658.5, 'n': 36406, 'o': 
+660.335, 't': '2026-07-10T04:00:00Z', 'v': 1768166, 'vw': 668.850935}, 
+'latestQuote': {'ap': 707.58, 'as': 40, 'ax': 'V', 'bp': 641.32, 'bs': 40, 
+'bx': 'V', 'c': ['R'], 't': '2026-07-10T20:00:00.001606723Z', 'z': 'C'}, 
+'latestTrade': {'c': ['@'], 'i': 36404, 'p': 669.25, 's': 100, 't': 
+'2026-07-10T19:59:58.755861202Z', 'x': 'V', 'z': 'C'}, 'minuteBar': {'c': 
+669.25, 'h': 670.39, 'l': 668.735, 'n': 461, 'o': 670.39, 't': 
+'2026-07-10T19:59:00Z', 'v': 16033, 'vw': 669.332998}, 'prevDailyBar': {'c': 
+631.48, 'h': 633.26, 'l': 577.21, 'n': 24114, 'o': 584.005, 't': 
+'2026-07-09T04:00:00Z', 'v': 1030716, 'vw': 610.630934}, 'symbol': 'META'}
+2026-07-11 19:56:29,407 - src.data.market_data - INFO - Market snapshot for 
+TSLA: {'dailyBar': {'c': 407.77, 'h': 413.09, 'l': 402.965, 'n': 15822, 'o': 
+411.47, 't': '2026-07-10T04:00:00Z', 'v': 773399, 'vw': 409.321199}, 
+'latestQuote': {'ap': 0, 'as': 0, 'ax': ' ', 'bp': 389.84, 'bs': 40, 'bx': 
+'V', 'c': ['R'], 't': '2026-07-10T20:00:01.011887886Z', 'z': 'C'}, 
+'latestTrade': {'c': ['@', 'T'], 'i': 15817, 'p': 407.43, 's': 113, 't': 
+'2026-07-10T20:08:12.898555594Z', 'x': 'V', 'z': 'C'}, 'minuteBar': {'c': 
+407.43, 'h': 407.43, 'l': 407.43, 'n': 2, 'o': 407.43, 't': 
+'2026-07-10T20:08:00Z', 'v': 120, 'vw': 407.43}, 'prevDailyBar': {'c': 406.51, 
+'h': 407.82, 'l': 390.99, 'n': 14539, 'o': 393.82, 't': 
+'2026-07-09T04:00:00Z', 'v': 720533, 'vw': 400.755388}, 'symbol': 'TSLA'}
+2026-07-11 19:56:29,408 - src.agents.fundamental_agent - WARNING - No 
+fundamental data for MSFT, skipping analysis
+2026-07-11 19:56:29,408 - src.agents.news_agent - INFO - News analysis for MSFT
+2026-07-11 19:56:29,408 - src.agents.quant_agent - INFO - Quant analysis for 
+MSFT
+2026-07-11 19:56:29,409 - src.agents.technical_agent - INFO - Technical 
+analysis for MSFT
+2026-07-11 19:56:29,754 - httpx - INFO - HTTP Request: POST 
+https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-07-11 19:56:29,756 - src.agents.news_agent - INFO - News signal for MSFT: 
+SignalType.HOLD (score: 50.0)
+2026-07-11 19:56:29,882 - httpx - INFO - HTTP Request: POST 
+https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-07-11 19:56:29,885 - src.agents.quant_agent - INFO - Quant signal for 
+MSFT: SignalType.BUY (score: 70.0)
+2026-07-11 19:56:29,895 - httpx - INFO - HTTP Request: POST 
+https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-07-11 19:56:29,897 - src.agents.technical_agent - INFO - Technical signal 
+for MSFT: SignalType.HOLD (score: 50.0)
+2026-07-11 19:56:29,898 - __main__ - ERROR - Error analyzing MSFT: 'Settings' 
+object has no attribute 'weight_technical'
+2026-07-11 19:56:29,898 - __main__ - INFO - 
+============================================================
+2026-07-11 19:56:29,898 - __main__ - INFO - Analyzing: NVDA
+2026-07-11 19:56:29,898 - __main__ - INFO - 
+============================================================
+2026-07-11 19:56:29,898 - src.core.orchestrator - INFO - Running trading agent 
+graph for symbol=NVDA
+2026-07-11 19:56:30,638 - src.data.market_data - INFO - Market snapshot for 
+META: {'dailyBar': {'c': 669.25, 'h': 677.86, 'l': 658.5, 'n': 36406, 'o': 
+660.335, 't': '2026-07-10T04:00:00Z', 'v': 1768166, 'vw': 668.850935}, 
+'latestQuote': {'ap': 707.58, 'as': 40, 'ax': 'V', 'bp': 641.32, 'bs': 40, 
+'bx': 'V', 'c': ['R'], 't': '2026-07-10T20:00:00.001606723Z', 'z': 'C'}, 
+'latestTrade': {'c': ['@'], 'i': 36404, 'p': 669.25, 's': 100, 't': 
+'2026-07-10T19:59:58.755861202Z', 'x': 'V', 'z': 'C'}, 'minuteBar': {'c': 
+669.25, 'h': 670.39, 'l': 668.735, 'n': 461, 'o': 670.39, 't': 
+'2026-07-10T19:59:00Z', 'v': 16033, 'vw': 669.332998}, 'prevDailyBar': {'c': 
+631.48, 'h': 633.26, 'l': 577.21, 'n': 24114, 'o': 584.005, 't': 
+'2026-07-09T04:00:00Z', 'v': 1030716, 'vw': 610.630934}, 'symbol': 'META'}
+2026-07-11 19:56:30,640 - src.data.market_data - INFO - Market snapshot for 
+AAPL: {'dailyBar': {'c': 315.32, 'h': 316.91, 'l': 312.17, 'n': 24693, 'o': 
+314.72, 't': '2026-07-10T04:00:00Z', 'v': 1326282, 'vw': 314.497838}, 
+'latestQuote': {'ap': 0, 'as': 0, 'ax': ' ', 'bp': 298.72, 'bs': 40, 'bx': 
+'V', 'c': ['R'], 't': '2026-07-10T20:00:02.260015826Z', 'z': 'C'}, 
+'latestTrade': {'c': ['@'], 'i': 24687, 'p': 315.32, 's': 64, 't': 
+'2026-07-10T19:59:59.959018437Z', 'x': 'V', 'z': 'C'}, 'minuteBar': {'c': 
+315.32, 'h': 315.34, 'l': 315.02, 'n': 522, 'o': 315.08, 't': 
+'2026-07-10T19:59:00Z', 'v': 30305, 'vw': 315.175353}, 'prevDailyBar': {'c': 
+316.16, 'h': 316.53, 'l': 308.19, 'n': 26195, 'o': 310.45, 't': 
+'2026-07-09T04:00:00Z', 'v': 1441032, 'vw': 313.777278}, 'symbol': 'AAPL'}
+2026-07-11 19:56:30,643 - src.data.market_data - INFO - Market snapshot for 
+MSFT: {'dailyBar': {'c': 385.09, 'h': 391.8, 'l': 381.54, 'n': 23098, 'o': 
+387.64, 't': '2026-07-10T04:00:00Z', 'v': 969305, 'vw': 385.123628}, 
+'latestQuote': {'ap': 0, 'as': 0, 'ax': ' ', 'bp': 367.94, 'bs': 40, 'bx': 
+'V', 'c': ['R'], 't': '2026-07-10T20:00:03.683879046Z', 'z': 'C'}, 
+'latestTrade': {'c': ['@'], 'i': 23097, 'p': 385.09, 's': 80, 't': 
+'2026-07-10T19:59:59.040166666Z', 'x': 'V', 'z': 'C'}, 'minuteBar': {'c': 
+385.09, 'h': 385.1, 'l': 384.795, 'n': 508, 'o': 384.94, 't': 
+'2026-07-10T19:59:00Z', 'v': 20324, 'vw': 384.892649}, 'prevDailyBar': {'c': 
+384.24, 'h': 384.64, 'l': 373.475, 'n': 25033, 'o': 374.47, 't': 
+'2026-07-09T04:00:00Z', 'v': 1217629, 'vw': 379.475098}, 'symbol': 'MSFT'}
+2026-07-11 19:56:30,647 - src.data.market_data - INFO - Market snapshot for 
+NVDA: {'dailyBar': {'c': 210.99, 'h': 210.99, 'l': 202.07, 'n': 58888, 'o': 
+202.11, 't': '2026-07-10T04:00:00Z', 'v': 7548841, 'vw': 208.757233}, 
+'latestQuote': {'ap': 230, 'as': 400, 'ax': 'V', 'bp': 210.47, 'bs': 100, 
+'bx': 'V', 'c': ['R'], 't': '2026-07-10T20:46:39.940646267Z', 'z': 'C'}, 
+'latestTrade': {'c': ['@'], 'i': 58884, 'p': 210.99, 's': 100, 't': 
+'2026-07-10T19:59:59.926998578Z', 'x': 'V', 'z': 'C'}, 'minuteBar': {'c': 
+210.99, 'h': 210.99, 'l': 210.65, 'n': 941, 'o': 210.67, 't': 
+'2026-07-10T19:59:00Z', 'v': 86208, 'vw': 210.775257}, 'prevDailyBar': {'c': 
+202.695, 'h': 204.58, 'l': 198.98, 'n': 42515, 'o': 204.46, 't': 
+'2026-07-09T04:00:00Z', 'v': 4867367, 'vw': 202.312089}, 'symbol': 'NVDA'}
+2026-07-11 19:56:30,653 - src.data.market_data - INFO - Market snapshot for 
+TSLA: {'dailyBar': {'c': 407.77, 'h': 413.09, 'l': 402.965, 'n': 15822, 'o': 
+411.47, 't': '2026-07-10T04:00:00Z', 'v': 773399, 'vw': 409.321199}, 
+'latestQuote': {'ap': 0, 'as': 0, 'ax': ' ', 'bp': 389.84, 'bs': 40, 'bx': 
+'V', 'c': ['R'], 't': '2026-07-10T20:00:01.011887886Z', 'z': 'C'}, 
+'latestTrade': {'c': ['@', 'T'], 'i': 15817, 'p': 407.43, 's': 113, 't': 
+'2026-07-10T20:08:12.898555594Z', 'x': 'V', 'z': 'C'}, 'minuteBar': {'c': 
+407.43, 'h': 407.43, 'l': 407.43, 'n': 2, 'o': 407.43, 't': 
+'2026-07-10T20:08:00Z', 'v': 120, 'vw': 407.43}, 'prevDailyBar': {'c': 406.51, 
+'h': 407.82, 'l': 390.99, 'n': 14539, 'o': 393.82, 't': 
+'2026-07-09T04:00:00Z', 'v': 720533, 'vw': 400.755388}, 'symbol': 'TSLA'}
+2026-07-11 19:56:30,661 - src.data.market_data - INFO - Market snapshot for 
+AMZN: {'dailyBar': {'c': 245.35, 'h': 251, 'l': 244.465, 'n': 17618, 'o': 
+250.03, 't': '2026-07-10T04:00:00Z', 'v': 1174412, 'vw': 245.966497}, 
+'latestQuote': {'ap': 257.28, 'as': 100, 'ax': 'V', 'bp': 236.93, 'bs': 100, 
+'bx': 'V', 'c': ['R'], 't': '2026-07-10T20:00:00.00620682Z', 'z': 'C'}, 
+'latestTrade': {'c': ['@'], 'i': 17604, 'p': 245.35, 's': 100, 't': 
+'2026-07-10T19:59:58.946928108Z', 'x': 'V', 'z': 'C'}, 'minuteBar': {'c': 
+245.35, 'h': 245.35, 'l': 245.15, 'n': 456, 'o': 245.165, 't': 
+'2026-07-10T19:59:00Z', 'v': 30912, 'vw': 245.229504}, 'prevDailyBar': {'c': 
+246.96, 'h': 247.3, 'l': 238.265, 'n': 19358, 'o': 240.195, 't': 
+'2026-07-09T04:00:00Z', 'v': 1653255, 'vw': 242.685457}, 'symbol': 'AMZN'}
+2026-07-11 19:56:30,663 - src.data.market_data - INFO - Market snapshot for 
+GOOGL: {'dailyBar': {'c': 357.17, 'h': 357.8, 'l': 352.79, 'n': 15794, 'o': 
+357.8, 't': '2026-07-10T04:00:00Z', 'v': 608752, 'vw': 355.467064}, 
+'latestQuote': {'ap': 375.31, 'as': 40, 'ax': 'V', 'bp': 339.47, 'bs': 40, 
+'bx': 'V', 'c': ['R'], 't': '2026-07-10T20:00:00.482157716Z', 'z': 'C'}, 
+'latestTrade': {'c': ['@'], 'i': 15792, 'p': 357.17, 's': 40, 't': 
+'2026-07-10T19:59:58.524790026Z', 'x': 'V', 'z': 'C'}, 'minuteBar': {'c': 
+357.17, 'h': 357.18, 'l': 356.82, 'n': 403, 'o': 357.06, 't': 
+'2026-07-10T19:59:00Z', 'v': 16045, 'vw': 356.91768}, 'prevDailyBar': {'c': 
+358.88, 'h': 359.615, 'l': 351.105, 'n': 19428, 'o': 355.135, 't': 
+'2026-07-09T04:00:00Z', 'v': 887524, 'vw': 355.274507}, 'symbol': 'GOOGL'}
+2026-07-11 19:56:30,665 - src.agents.fundamental_agent - WARNING - No 
+fundamental data for NVDA, skipping analysis
+2026-07-11 19:56:30,666 - src.agents.news_agent - INFO - News analysis for NVDA
+2026-07-11 19:56:30,666 - src.agents.quant_agent - INFO - Quant analysis for 
+NVDA
+2026-07-11 19:56:30,666 - src.agents.technical_agent - INFO - Technical 
+analysis for NVDA
+2026-07-11 19:56:31,010 - httpx - INFO - HTTP Request: POST 
+https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-07-11 19:56:31,012 - src.agents.news_agent - INFO - News signal for NVDA: 
+SignalType.HOLD (score: 50.0)
+2026-07-11 19:56:31,149 - httpx - INFO - HTTP Request: POST 
+https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-07-11 19:56:31,152 - src.agents.quant_agent - INFO - Quant signal for 
+NVDA: SignalType.HOLD (score: 60.0)
+2026-07-11 19:56:31,158 - httpx - INFO - HTTP Request: POST 
+https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-07-11 19:56:31,159 - src.agents.technical_agent - INFO - Technical signal 
+for NVDA: SignalType.HOLD (score: 50.0)
+2026-07-11 19:56:31,160 - __main__ - ERROR - Error analyzing NVDA: 'Settings' 
+object has no attribute 'weight_technical'
+2026-07-11 19:56:31,160 - __main__ - INFO - 
+===============================================================================
+=
+2026-07-11 19:56:31,160 - __main__ - INFO - Summary
+2026-07-11 19:56:31,160 - __main__ - INFO - ===================================
+=============================================
+2026-07-11 19:56:31,160 - __main__ - INFO - Completed: 0/3
+2026-07-11 19:56:31,160 - __main__ - INFO - 
+\u2713 Trading agents scan complete
